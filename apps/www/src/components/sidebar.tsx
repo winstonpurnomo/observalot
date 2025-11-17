@@ -1,6 +1,8 @@
 import {
   CaretUpDownIcon,
+  FlaskIcon,
   GlobeHemisphereWestIcon,
+  ListDashesIcon,
   MoonIcon,
   SunIcon,
 } from "@phosphor-icons/react";
@@ -36,6 +38,16 @@ const sidebarItems = [
     name: "Home",
     href: "/",
     icon: GlobeHemisphereWestIcon,
+  },
+  {
+    name: "Logs",
+    href: "/logs",
+    icon: ListDashesIcon,
+  },
+  {
+    name: "Demo",
+    href: "/demo",
+    icon: FlaskIcon,
   },
 ];
 
